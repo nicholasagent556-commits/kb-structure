@@ -1,0 +1,19 @@
+{
+  "name": "Knowledge Base",
+  "description": "Central storage for learnings, notes, and utilities",
+  "created": "2026-06-02",
+  "structure": {
+    "learnings/": "Organized by date (YYYY-MM-DD-topic.md)",
+    "notes/projects/": "Project-specific documentation",
+    "notes/system/": "System and architectural notes",
+    "scripts/": "Utility scripts"
+  },
+  "entries": [
+    {
+      "date": "2026-06-02",
+      "topic": "7-agents-software-factory",
+      "source": "BlockTempo",
+      "file": "learnings/2026-06-02-7-agents.md"
+    }
+  ]
+}
